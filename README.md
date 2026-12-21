@@ -7,7 +7,7 @@ A beginner's attempt (Istg one day this shit will be better than c.ai 🐧) to f
 ## Too Long Dont Read
 
 Here's the .gguf file:
-[`shimotsukimerin/hinomori-shiho-ai](https://huggingface.co/shimotsukimerin/hinomori-shiho-ai)
+[`shimotsukimerin/hinomori-shiho-ai`](https://huggingface.co/shimotsukimerin/hinomori-shiho-ai)
 
 ---
 
