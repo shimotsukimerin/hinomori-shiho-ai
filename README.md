@@ -4,6 +4,13 @@ A beginner's attempt (Istg one day this shit will be better than c.ai 🐧) to f
 
 ---
 
+## Too Long Dont Read
+
+Here's the .gguf file:
+[`shimotsukimerin/hinomori-shiho-ai](https://huggingface.co/shimotsukimerin/hinomori-shiho-ai)
+
+---
+
 ## Notes
 - **Base Model:** [`google/gemma-4-E4B-it`](https://huggingface.co/google/gemma-4-E4B-it) (Apache 2.0, ~4.5B effective parameters, 128K context window, veri gud EN/JP support).
 - **Adaptive Colab Training:** Automatically uses **Full `bf16` LoRA** on **L4 (24GB) / A100** GPUs and falls back to **4-bit QLoRA** on **T4 (15GB)** GPUs or `google/gemma-4-12B-it`.
