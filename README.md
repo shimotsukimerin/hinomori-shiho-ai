@@ -22,13 +22,15 @@ hinomori-shiho-ai/
 │   ├── system_prompt.md                 # EN / JP system prompts (training & inference)
 │   └── character.md                     # Character profile & backstory
 ├── data/
-│   ├── shiho_lore_qa.jsonl              # 40 lore Q&A examples (20 EN + 20 JP)
-│   └── shiho_casual_qa.jsonl            # 28 casual 1-on-1 chat examples (14 EN + 14 JP)
+│   ├── shiho_lore_qa.jsonl              # Lore Q&A examples (20 EN + 20 JP)
+│   ├── shiho_casual_qa.jsonl            # 1-on-1 chat examples (14 EN + 14 JP)
+│   ├── shiho_dataset_train.jsonl        # Generated full training dataset (git-ignored)
+│   └── user_memory.json                 # Local persistent user memory (git-ignored)
 ├── scripts/
-│   ├── build_dataset_from_repo.py       # Build balanced EN/JP dataset from ProjectSekai-story
+│   ├── build_dataset_from_repo.py       # Build dataset from ProjectSekai-story
 │   ├── parse_transcript_to_jsonl.py     # Convert plain 'Speaker: Dialogue' text into JSONL
 │   ├── validate_dataset.py              # Validate JSONL format before training
-│   └── chat_local.py                    # Local Ollama chat client with persistent memory
+│   └── chat_local.py                    # Local Ollama chat client
 └── notebooks/
     ├── train.ipynb                      # Fine-tune Gemma 4 E4B on Google Colab
     └── export_gguf.ipynb                # Merge LoRA adapter & export to GGUF (Q8_0 / Q4_K_M)
