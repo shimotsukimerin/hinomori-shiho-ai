@@ -1,0 +1,24 @@
+# Model weights & archives
+*.gguf
+*.safetensors
+*.bin
+*.zip
+adapters/
+
+# Generated / private data
+data/shiho_dataset_train.jsonl
+data/user_memory.json
+
+# Hugging Face-only model card (upload directly as README.md on HF)
+HUGGINGFACE_MODEL_CARD.md
+
+# Python & Jupyter
+__pycache__/
+*.pyc
+.venv/
+venv/
+.ipynb_checkpoints/
+
+# OS files
+.DS_Store
+Thumbs.db
