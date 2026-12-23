@@ -10,7 +10,7 @@ data/shiho_dataset_train.jsonl
 data/user_memory.json
 
 # Hugging Face-only model card (upload directly as README.md on HF)
-HUGGINGFACE_MODEL_CARD.md
+HUGGINGFACE_README.md
 
 # Python & Jupyter
 __pycache__/
